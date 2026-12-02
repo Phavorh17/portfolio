@@ -1,9 +1,11 @@
 import React from 'react'
-
-const footer = () => {
+import './footer.css'
+const Footer = () => {
   return (
-    <div>footer</div>
+    <footer className='footer'>
+        copyright &169; 2023 Favour Chinemelum. All rights reserved.
+    </footer>
   )
 }
 
-export default footer
+export default Footer
